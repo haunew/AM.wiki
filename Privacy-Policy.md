@@ -1,5 +1,5 @@
 # Privacy Policy
-This privacy agreement is provided by Proxy Master and applies to tool applications. Our software and services may include various functions and content provided and transmitted by us and third parties, such as advertisements.
+This privacy agreement is provided by AM-App Management and applies to tool applications. Our software and services may include various functions and content provided and transmitted by us and third parties, such as advertisements.
 
 If someone decides to use our mobile application or its services, this page is used to inform our users about our policies by collecting, using and disclosing personal information.
 
@@ -41,7 +41,7 @@ Our mobile application may contain links to other websites. If you click on a th
 
 When using the application, we use the following permissions. All these permissions are to improve the application. Please read why these permissions are needed in this application.
 
-Non-Storage permission:-This is used to store and delete files created using Photo Editor App.
+Non-Storage permission:-Apps need to get screen time permissions to manage apps.
 
 Photos/Media/Files:-To save the edited photo, read photoss from the device.
 
