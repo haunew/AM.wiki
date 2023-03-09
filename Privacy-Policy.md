@@ -1,4 +1,3 @@
-# Privacy Policy
 This privacy agreement is provided by AM and applies to tool applications. Our software and services may include various functions and content provided and transmitted by us and third parties, such as advertisements.
 
 If someone decides to use our mobile application or its services, this page is used to inform our users about our policies by collecting, using and disclosing personal information.
